@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fday\u002F[day]","\u002Fday\u002F[day]\u002Fcomplete","\u002Fpractice\u002F[topic]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
